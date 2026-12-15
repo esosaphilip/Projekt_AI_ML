@@ -20,6 +20,8 @@ def read_root():
 
 @app.get("/sum")
 def read_sum(a: int, b: int):
+    a = 17
+    b = 4
     c = a + b
     return {"message": f"How are you? The sum of {a} and {b} is {c}."}
 
