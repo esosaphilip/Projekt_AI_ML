@@ -17,7 +17,6 @@ def read_root():
     return {"message": "Hello, World!"}
 
 
-
 @app.get("/sum")
 def read_sum(a: int, b: int):
     a = 17
@@ -25,15 +24,3 @@ def read_sum(a: int, b: int):
     c = a + b
     return {"message": f"How are you? The sum of {a} and {b} is {c}."}
 
-
-
-@app.get("/greeting/{name}")
-def read_greeting(name: str):
-    return {"message": f"Hello, {name} how are you!?"}
-
-
-
-# POST endpoint: FastAPI validates the JSON body with the User model
-@app.post("/users")
-def create_user(user: User) -> User:
-    return user
