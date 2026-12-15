@@ -35,3 +35,8 @@ def read_greeting(name: str):
 @app.post("/users")
 def create_user(user: User) -> User:
     return user
+
+
+@app.get("/delete/{name}")
+def delete_user(name: str):
+    return {"message": f"User {name} has been deleted."}
